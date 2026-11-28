@@ -1,0 +1,3 @@
+[submodule "hermes-starter"]
+	path = hermes-starter
+	url = https://github.com/nalutbae/hermes-starter.git

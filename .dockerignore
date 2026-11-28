@@ -1,0 +1,7 @@
+.git
+.github
+hermes-starter/home/.env
+hermes-starter/**/.env
+**/*.db
+**/*.lock
+**/__pycache__
